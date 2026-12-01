@@ -1398,7 +1398,7 @@ Manual vetting largely follows the protocol of @reichert2018 and previous analys
 
 Starting in 2024, the NNW Bat Hub implemented manual vetting of only a subset of all the bioacoustic data collected under the NABat program. Given the project's large scale, manually vetting all recordings is not feasible long-term. To address this, the NNW Bat Hub, in collaboration with WCSC and contractor Brian Paterson, developed procedures to ensure that selecting a subset of recordings for manual review minimizes biases in analytical results. These standards prioritize the accurate identification of rare and difficult-to-recognize species to maintain the integrity of models and analyses.
 
-To ensure data accuracy, manual verification was conducted based on the number of tagged recordings at each site. For sites with 200 or fewer tagged recordings, all non-noise recordings were manually reviewed. For sites with more than 200 tagged recordings, verification depended on the proportion of recordings assigned a species label. All tags for rare species (comprising ≤10% of prior years' identifications) and commonly misidentified species were fully vetted. Specifically, all Eastern Red Bat (*Lasiurus borealis*) tags were manually reviewed due to frequent misclassification as Little Brown Bats (*Myotis lucifugus*). Additionally, recordings of common species were randomly selected for verification until 50% of total recordings were reviewed. If fewer than 50% of recordings had species tags, all classifier-assigned tags were manually verified, and "NoID" recordings were randomly selected until 50% of all recordings were reviewed.
+To ensure data accuracy, manual verification was conducted based on the number of tagged recordings at each site. For sites with 200 or fewer tagged recordings, all non-noise recordings were manually reviewed. For sites with more than 200 tagged recordings, verification depended on the proportion of recordings assigned a species label. All tags for rare species (comprising ≤10% of prior years' identifications) and commonly misidentified species were fully vetted. Specifically, all eastern red bat (*Lasiurus borealis*) tags were manually reviewed because little brown Myotis (*Myotis lucifugus*) calls are frequently misclassified as eastern red bat. Additionally, recordings of common species were randomly selected for verification until 50% of total recordings were reviewed. If fewer than 50% of recordings had species tags, all classifier-assigned tags were manually verified, and "NoID" recordings were randomly selected until 50% of all recordings were reviewed.
 
 ## Statistical Analyses
 
@@ -1624,7 +1624,7 @@ All regional trend models converged; however, after inspecting model fit, we jud
 #| warning: false
 #| message: false
 #| label: tbl-regiontrend
-#| tbl-cap:  Regional trend estimates (± 95% CI) from NABat acoustic monitoring in British Columbia, 2016–2024, adjusted for covariates. Trends are estimated on a log scale, so an estimate of 0.05 corresponds to an annual change of approximately 5%. Significant results (p < 0.05) are shown in bold. Asterisks (**) mark species detected in a region whose model was excluded after diagnostic checks showed poor fit. Blank cells mean the species was not modelled in that region.
+#| tbl-cap:  Regional trend estimates (± 95% CI) from NABat acoustic monitoring in British Columbia, 2016–2025, adjusted for covariates. Trends are estimated on a log scale, so an estimate of 0.05 corresponds to an annual change of approximately 5%. Significant results (p < 0.05) are shown in bold. Asterisks (**) mark species detected in a region whose model was excluded after diagnostic checks showed poor fit. Blank cells mean the species was not modelled in that region.
 #| tbl-pos: 'H'
 
 if (is_html) {
@@ -1877,6 +1877,8 @@ The BC NABat program has yielded a large and robust acoustic dataset that provid
 # Acknowledgements
 
 The BC NABat program relies on partnerships across the province. Wildlife Conservation Society Canada did much of the foundational work to build the program and continues to give valuable guidance on keeping it going. We are also grateful to the many partners who have contributed their time, data, and dedication, including BC Community Bat Program; BC Ministry of Water, Land and Resource Stewardship; BC Parks; BW Gold Ltd.; Christina Lake Stewardship Society; Haida Gwaii Community Bat Program; Ktunaxa Nation Council; Kwadacha Nation; Lakelse Watershed Stewards Society; Lillooet Naturalist Society; Nature Conservancy of Canada; Okanagan Community Bat Program; Okanagan Nation Alliance; Parks Canada (including Pacific Rim National Park Reserve and Glacier and Mount Revelstoke National Parks); Peace Community Bat Program; Pemberton Wildlife Association; Salt Spring Conservancy; Saulteau First Nations; Skeena Community Bat Program; Slocan Lake Stewardship Society; Splitrock Environmental Sekw’el’was; Stewardship Pemberton Society; Tsay Keh Dene Nation; West Moberly First Nations; Yaq̓it ʔa·knuqⱡi’it First Nation; and Zonal Ecosystems and Wildlife Consultants. We would like to thank all of the volunteers and field technicians across these organizations whose efforts made the data collection possible.
+
+{{< pagebreak >}}
 
 # Appendix A {#sec-AppendixA}
 
